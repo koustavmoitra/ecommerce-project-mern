@@ -2,12 +2,11 @@ const mongoose = require('mongoose')
 
 const categorySchema = new mongoose.Schema(
     {
+        // fixed : earlier we wrote "type" inside "type" by mistake
         name: {
-            type: {
-                type: String,
-                required: true,
-                unique: true
-            }
+            type: String,
+            required: true,
+            unique: true
         },
 
         description : {

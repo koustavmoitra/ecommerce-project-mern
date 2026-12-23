@@ -27,6 +27,7 @@ const addSampleData = async () => {
                 description : "Gaming laptop",
                 price : 45000,
                 stock : 10,
+                image : "https://placehold.co/400x300?text=Laptop",
                 category : category._id
             },
             { upsert : true, new : true}
@@ -37,8 +38,9 @@ const addSampleData = async () => {
             {
                 name : "headphones",
                 description : "wireless headphones",
-                price : 45000,
+                price : 2500,
                 stock : 10,
+                image : "https://placehold.co/400x300?text=Headphones",
                 category : category._id
             },
             { upsert : true , new : true}
