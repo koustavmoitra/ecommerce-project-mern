@@ -17,7 +17,9 @@ const userSchema = new mongoose.Schema(
 
         password : {
             type : String,
-            required : true
+            required : true,
+            // password will not come in normal queries, we have to ask for it with .select("+password")
+            select : false
         },
 
         role :{
